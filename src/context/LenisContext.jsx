@@ -3,6 +3,8 @@ import { createContext, useContext, useEffect, useRef, useState, useCallback } f
 import Lenis from 'lenis';
 
 const LenisContext = createContext(null);
+// The instance ref never changes, so consumers of this context do not re-render on scroll.
+const LenisRefContext = createContext({ current: null });
 
 export function LenisProvider({ children }) {
   const lenisRef = useRef(null);
@@ -16,8 +18,7 @@ export function LenisProvider({ children }) {
   useEffect(() => {
     const lenis = new Lenis({
       autoRaf: true,
-      duration: 1.6,
-      easing: (t) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
+      lerp: 0.085,
       smoothWheel: true,
       touchMultiplier: 1.5,
     });
@@ -40,10 +41,16 @@ export function LenisProvider({ children }) {
   }, []);
 
   return (
-    <LenisContext.Provider value={{ lenis: lenisRef, scrollData }}>
-      {children}
-    </LenisContext.Provider>
+    <LenisRefContext.Provider value={lenisRef}>
+      <LenisContext.Provider value={{ lenis: lenisRef, scrollData }}>
+        {children}
+      </LenisContext.Provider>
+    </LenisRefContext.Provider>
   );
+}
+
+export function useLenis() {
+  return useContext(LenisRefContext);
 }
 
 export function useLenisScroll() {

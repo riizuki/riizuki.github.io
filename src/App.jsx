@@ -14,6 +14,7 @@ import Contact from './pages/Contact';
 import Journal from './pages/Journal';
 import NotFound from './pages/NotFound';
 import Loader from './components/Loader';
+import Cursor from './components/Cursor';
 
 function App() {
   const [loading, setLoading] = useState(true);
@@ -30,6 +31,7 @@ function App() {
   if (loading) {
     return (
       <ThemeProvider>
+        <Cursor />
         <Loader />
       </ThemeProvider>
     );
@@ -37,6 +39,7 @@ function App() {
 
   return (
     <ThemeProvider>
+      <Cursor />
       <LenisProvider>
         <Router>
           <ScrollToTop />

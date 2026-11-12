@@ -46,44 +46,51 @@ const resources = {
       },
       "projects": {
         "title": "Selected Projects",
-        "subtitle": "A curated collection of mid-century inspired digital artifacts.",
+        "subtitle": "A selection of things I have designed and built.",
         "viewAll": "All projects",
         "list": [
           {
             "title": "Mobile Redesign - Portfolio",
             "description": "A fully responsive mobile redesign of this personal portfolio, featuring a brutalist bento grid, immersive typography, and neon cyber aesthetics.",
             "tags": ["React", "TailwindCSS", "Framer Motion"],
-            "image": "/images/projects/mobile-portfolio.jpg"
+            "image": "/images/projects/mobile-portfolio.jpg",
+            "category": "web"
           },
           {
             "title": "Piano Teacher Portfolio",
             "description": "An elegant and modern personal branding website design for a private piano teacher. Built on the concept of 'Elegant Classical Piano meets Modern Minimalism' with warm ivory and charcoal palettes, highlighting professional music education.",
             "tags": ["UI/UX Design", "Figma", "Branding"],
-            "image": "/images/projects/piano-teacher.jpg"
+            "image": "/images/projects/piano-teacher.jpg",
+            "category": "design"
           },
           {
             "title": "Portfolio UI Design",
             "description": "Professional portfolio UI design to build digital identity as a Frontend Developer & UI/UX Designer.",
             "tags": ["Figma"],
-            "image": "/images/projects/portofolioui.png"
+            "image": "/images/projects/portofolioui.png",
+            "category": "design"
           },
           {
             "title": "Social Awareness Website",
             "description": "Social campaign website raising awareness about humanitarian issues in Papua.",
             "tags": ["HTML", "CSS", "Javascript", "Webpack"],
-            "image": "/images/projects/papua.png"
+            "image": "/images/projects/papua.png",
+            "category": "web"
           },
           {
             "title": "City Blog Web App",
             "description": "Interactive blog showcasing the culture and charm of Bandung city.",
             "tags": ["ReactJS"],
-            "image": "/images/projects/bandungcity.png"
+            "image": "/images/projects/bandungcity.png",
+            "category": "web",
+            "featured": true
           },
           {
             "title": "Bookshelf API Service",
             "description": "RESTful API for book collection management, complete with docs and deployment-ready.",
             "tags": ["Postman", "NodeJS", "Google Cloud"],
-            "image": "/images/projects/bookshelf.png"
+            "image": "/images/projects/bookshelf.png",
+            "category": "backend"
           }
         ]
       },
@@ -148,19 +155,64 @@ const resources = {
         "copyrighttext": "Copyright"
       },
       "home": {
-        "expertise": "Expertise",
-        "allskills": "All Skills",
-        "honors": "Honors",
-        "viewall": "View All",
-        "featured": "Featured Work"
+        "discipline": "Software engineer + UI/UX designer",
+        "seeWork": "See the work",
+        "heroCaption": "Rizky Al Farid Hafizh — Bandung, Indonesia",
+        "manifesto": [
+          "Not what",
+          "the code says.",
+          "What the user",
+          "remembers."
+        ],
+        "manifestoLead": "One person for the whole build — from the first sketch in Figma to the last commit in production.",
+        "verbs": [
+          "Research",
+          "Design",
+          "Build",
+          "Test",
+          "Ship",
+          "Iterate"
+        ],
+        "featured": "Selected work",
+        "workIntro": "Web apps, interface design and backend services — the projects I would show first.",
+        "filters": {
+          "all": "All",
+          "web": "Web",
+          "design": "Design",
+          "backend": "Backend"
+        },
+        "allProjects": "All projects",
+        "featureLabel": "Featured case",
+        "featureCredit": "Design and development by Rizky",
+        "viewProject": "View the project",
+        "stack": "Tools I keep company with",
+        "stackIntro": "Languages, frameworks and tools I reach for — some for one project, most for years.",
+        "services": "What I do",
+        "servicesIntro": "From the interface to the API, each layer is built by the same pair of hands — so nothing gets lost between design and deploy.",
+        "allSkills": "All skills",
+        "honors": "Certified along the way",
+        "honorsIntro": "Courses and exams finished between projects — each one a skill put to work.",
+        "experience": "Career so far",
+        "experienceIntro": "Campus, community and work — the places that shaped how I build.",
+        "fullStory": "Full story",
+        "journal": "From the journal",
+        "journalIntro": "Notes from outside the editor — community service, field work and the people met along the way.",
+        "allEntries": "All entries",
+        "contactLabel": "Tell me what you are building",
+        "deskProject": "New projects",
+        "deskProjectNote": "Freelance, collaborations and full-time roles.",
+        "deskBased": "Based in",
+        "deskElsewhere": "Elsewhere",
+        "deskTime": "Local time"
       },
       "journal": {
         "title": "The Digital Chronicle",
         "subtitle": "A collection of personal stories, thoughts, and memories.",
         "read_more": "Read Story"
       },
+      "cursor": { "view": "View", "open": "Open", "close": "Close" },
       "notfound": {
-        "title": "PAGE NOT FOUND",
+        "title": "Page not found",
         "description": "Whoops! It looks like you've wandered off the grid. The coordinates you provided don't exist in our current dimension.",
         "button": "Return to Base"
       }
@@ -210,44 +262,51 @@ const resources = {
       },
       "projects": {
         "title": "Proyek Pilihan",
-        "subtitle": "Koleksi pilihan karya digital yang terinspirasi dari gaya pertengahan abad.",
+        "subtitle": "Pilihan karya yang telah saya rancang dan bangun.",
         "viewAll": "Semua proyek",
         "list": [
           {
             "title": "Desain Mobile - Portofolio",
             "description": "Desain ulang versi mobile dari portofolio personal ini, menampilkan antarmuka bento grid brutalist, tipografi imersif, dan estetika siber neon.",
             "tags": ["React", "TailwindCSS", "Framer Motion"],
-            "image": "/images/projects/mobile-portfolio.jpg"
+            "image": "/images/projects/mobile-portfolio.jpg",
+            "category": "web"
           },
           {
             "title": "Portofolio Guru Piano",
             "description": "Desain website personal branding elegan dan modern untuk guru les piano privat. Mengusung konsep 'Elegant Classical Piano meets Modern Minimalism' dengan palet ivory dan charcoal yang hangat, menonjolkan profesionalitas pendidikan musik.",
             "tags": ["UI/UX Design", "Figma", "Branding"],
-            "image": "/images/projects/piano-teacher.jpg"
+            "image": "/images/projects/piano-teacher.jpg",
+            "category": "design"
           },
           {
             "title": "Desain UI Portofolio",
             "description": "Desain UI portofolio profesional untuk membangun identitas digital sebagai Frontend Developer & UI/UX Designer.",
             "tags": ["Figma"],
-            "image": "/images/projects/portofolioui.png"
+            "image": "/images/projects/portofolioui.png",
+            "category": "design"
           },
           {
             "title": "Website Kesadaran Sosial",
             "description": "Website kampanye sosial untuk meningkatkan kesadaran tentang isu kemanusiaan di Papua.",
             "tags": ["HTML", "CSS", "Javascript", "Webpack"],
-            "image": "/images/projects/papua.png"
+            "image": "/images/projects/papua.png",
+            "category": "web"
           },
           {
             "title": "Aplikasi Web Blog Kota",
             "description": "Blog interaktif yang menampilkan budaya dan pesona kota Bandung.",
             "tags": ["ReactJS"],
-            "image": "/images/projects/bandungcity.png"
+            "image": "/images/projects/bandungcity.png",
+            "category": "web",
+            "featured": true
           },
           {
             "title": "Layanan API Rak Buku",
             "description": "RESTful API untuk manajemen koleksi buku, lengkap dengan dokumentasi dan siap di-deploy.",
             "tags": ["Postman", "NodeJS", "Google Cloud"],
-            "image": "/images/projects/bookshelf.png"
+            "image": "/images/projects/bookshelf.png",
+            "category": "backend"
           }
         ]
       },
@@ -312,19 +371,64 @@ const resources = {
         "copyrighttext": "Hak Cipta"
       },
       "home": {
-        "expertise": "Keahlian",
-        "allskills": "Semua Keahlian",
-        "honors": "Penghargaan",
-        "viewall": "Lihat Semua",
-        "featured": "Karya Pilihan"
+        "discipline": "Software engineer + desainer UI/UX",
+        "seeWork": "Lihat karya",
+        "heroCaption": "Rizky Al Farid Hafizh — Bandung, Indonesia",
+        "manifesto": [
+          "Bukan apa",
+          "kata kodenya.",
+          "Tapi apa yang",
+          "diingat user."
+        ],
+        "manifestoLead": "Satu orang untuk seluruh prosesnya — dari sketsa pertama di Figma sampai commit terakhir di production.",
+        "verbs": [
+          "Riset",
+          "Desain",
+          "Bangun",
+          "Uji",
+          "Rilis",
+          "Iterasi"
+        ],
+        "featured": "Karya pilihan",
+        "workIntro": "Aplikasi web, desain antarmuka, dan layanan backend — proyek yang pertama kali ingin saya tunjukkan.",
+        "filters": {
+          "all": "Semua",
+          "web": "Web",
+          "design": "Desain",
+          "backend": "Backend"
+        },
+        "allProjects": "Semua proyek",
+        "featureLabel": "Studi kasus pilihan",
+        "featureCredit": "Desain dan pengembangan oleh Rizky",
+        "viewProject": "Lihat proyeknya",
+        "stack": "Teknologi andalan saya",
+        "stackIntro": "Bahasa, framework, dan tools yang saya pakai — sebagian untuk satu proyek, kebanyakan sudah bertahun-tahun.",
+        "services": "Yang saya kerjakan",
+        "servicesIntro": "Dari antarmuka sampai API, setiap lapisan dikerjakan oleh tangan yang sama — jadi tidak ada yang hilang antara desain dan deploy.",
+        "allSkills": "Semua keahlian",
+        "honors": "Sertifikasi di sepanjang jalan",
+        "honorsIntro": "Kursus dan ujian yang diselesaikan di sela proyek — masing-masing jadi keahlian yang benar-benar dipakai.",
+        "experience": "Perjalanan karier",
+        "experienceIntro": "Kampus, komunitas, dan pekerjaan — tempat-tempat yang membentuk cara saya membangun.",
+        "fullStory": "Cerita lengkap",
+        "journal": "Dari jurnal",
+        "journalIntro": "Catatan di luar editor kode — pengabdian masyarakat, kerja lapangan, dan orang-orang yang ditemui di jalan.",
+        "allEntries": "Semua tulisan",
+        "contactLabel": "Ceritakan apa yang sedang kamu bangun",
+        "deskProject": "Proyek baru",
+        "deskProjectNote": "Freelance, kolaborasi, dan posisi full-time.",
+        "deskBased": "Berbasis di",
+        "deskElsewhere": "Temukan saya di",
+        "deskTime": "Waktu lokal"
       },
       "journal": {
         "title": "The Digital Chronicle",
         "subtitle": "Kumpulan cerita, pemikiran, dan kenangan pribadi.",
         "read_more": "Baca Cerita"
       },
+      "cursor": { "view": "Lihat", "open": "Buka", "close": "Tutup" },
       "notfound": {
-        "title": "HALAMAN TIDAK DITEMUKAN",
+        "title": "Halaman tidak ditemukan",
         "description": "Ups! Sepertinya Anda keluar dari jalur. Koordinat yang Anda tuju tidak tersedia di dimensi ini.",
         "button": "Kembali ke Beranda"
       }

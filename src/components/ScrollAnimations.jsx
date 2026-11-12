@@ -2,10 +2,6 @@ import { useRef } from 'react';
 import { motion, useInView } from 'framer-motion';
 import { useLenisScroll, useScrollProgress } from '../context/LenisContext';
 
-
-
-
-
 const revealVariants = {
   'fade-up': {
     hidden: { opacity: 0, y: 50 },
@@ -51,10 +47,6 @@ export function ScrollReveal({
   );
 }
 
-
-
-
-
 export function ParallaxLayer({
   children,
   speed = 0.3,
@@ -75,10 +67,6 @@ export function ParallaxLayer({
   );
 }
 
-
-
-
-
 export function VelocityText({ children, className = '' }) {
   const { scrollData } = useLenisScroll();
   const skew = Math.max(-5, Math.min(5, scrollData.velocity * 2));
@@ -93,10 +81,6 @@ export function VelocityText({ children, className = '' }) {
     </motion.div>
   );
 }
-
-
-
-
 
 const staggerContainer = {
   hidden: {},
@@ -143,11 +127,6 @@ export function StaggerItem({ children, className = '' }) {
   );
 }
 
-
-
-
-
-
 export function Starburst({ size = 40, color = '#E2A63B', className = '' }) {
   return (
     <div className={`${className.includes('absolute') ? '' : 'relative'} flex items-center justify-center ${className}`} style={{ width: size, height: size }}>
@@ -159,7 +138,6 @@ export function Starburst({ size = 40, color = '#E2A63B', className = '' }) {
   );
 }
 
-
 export function ColorBlock({ color, className = '' }) {
   return (
     <div 
@@ -168,10 +146,6 @@ export function ColorBlock({ color, className = '' }) {
     />
   );
 }
-
-
-
-
 
 export function ScrollProgressBar() {
   const { scrollData } = useLenisScroll();
