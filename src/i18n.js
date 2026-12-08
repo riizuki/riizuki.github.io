@@ -50,89 +50,54 @@ const resources = {
         "viewAll": "All projects",
         "list": [
           {
-            "title": "Mobile Redesign - Portfolio",
-            "description": "A fully responsive mobile redesign of this personal portfolio, featuring a brutalist bento grid, immersive typography, and neon cyber aesthetics.",
-            "tags": ["React", "TailwindCSS", "Framer Motion"],
-            "image": "/images/projects/mobile-portfolio.jpg",
-            "category": "web"
-          },
-          {
-            "title": "Piano Teacher Portfolio",
-            "description": "An elegant and modern personal branding website design for a private piano teacher. Built on the concept of 'Elegant Classical Piano meets Modern Minimalism' with warm ivory and charcoal palettes, highlighting professional music education.",
-            "tags": ["UI/UX Design", "Figma", "Branding"],
-            "image": "/images/projects/piano-teacher.jpg",
-            "category": "design"
-          },
-          {
-            "title": "Portfolio UI Design",
-            "description": "Professional portfolio UI design to build digital identity as a Frontend Developer & UI/UX Designer.",
-            "tags": ["Figma"],
-            "image": "/images/projects/portofolioui.png",
-            "category": "design"
-          },
-          {
-            "title": "Social Awareness Website",
-            "description": "Social campaign website raising awareness about humanitarian issues in Papua.",
-            "tags": ["HTML", "CSS", "Javascript", "Webpack"],
-            "image": "/images/projects/papua.png",
-            "category": "web"
-          },
-          {
-            "title": "City Blog Web App",
-            "description": "Interactive blog showcasing the culture and charm of Bandung city.",
-            "tags": ["ReactJS"],
-            "image": "/images/projects/bandungcity.png",
+            "title": "TOEFL Prediction Test",
+            "description": "A self-built TOEFL practice platform covering all three sections: 50 listening questions with audio, 40 structure questions and 50 reading questions. It handles timing, autosave, scoring and answer explanations, and each section keeps its own progress so a test can be taken in parts.",
+            "tags": ["React", "Vite", "Javascript"],
+            "image": "/images/projects/toefl-prediction.jpg",
             "category": "web",
+            "demoUrl": "https://toefl-prediction-test.vercel.app"
+          },
+          {
+            "title": "CatatPintar - AI Study Notes",
+            "description": "A collaborative note-taking app for students, built on Next.js with Prisma and NextAuth. I contributed the lecture-material upload pipeline, the automated quiz, flashcard and chatbot generation on top of Gemini, learning statistics, and the PDF export.",
+            "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
+            "image": "/images/projects/catatpintar.jpg",
+            "category": "web",
+            "codeUrl": "https://github.com/riizuki/CatatPintar"
+          },
+          {
+            "title": "The Ledger - Blockchain Demo",
+            "description": "An interactive blockchain lab that runs entirely in the browser, in English, Indonesian and Japanese. Seven chapters let you hash text, mine blocks in a Web Worker, corrupt a chain, gossip between peers, sign with real secp256k1 keys, and stage a 51% attack.",
+            "tags": ["Javascript", "Vite", "Web Workers", "i18n"],
+            "image": "/images/projects/blockchain-demo.jpg",
+            "category": "web",
+            "demoUrl": "https://riizuki.github.io/blockchain-demo/",
+            "codeUrl": "https://github.com/riizuki/blockchain-demo"
+          },
+          {
+            "title": "KKN Lebak Siliwangi 2",
+            "description": "A site documenting my university community-service group's work in Kelurahan Lebak Siliwangi, Bandung: reviving the waste bank, sorting waste with the residents, and building a bottle press and leaf shredder for RW 05 and RW 07. Covers the team, work programmes, location and photo gallery, in Indonesian and English.",
+            "tags": ["React", "Vite", "Framer Motion"],
+            "image": "/images/projects/lebak-siliwangi.jpg",
+            "category": "web",
+            "demoUrl": "https://lebak-siliwangi2.vercel.app",
+            "codeUrl": "https://github.com/riizuki/lebak-siliwangi2"
+          },
+          {
+            "title": "Food Recognizer",
+            "description": "An Android app that identifies food from the camera with an on-device TensorFlow Lite model, then estimates its nutrition through Gemini and suggests recipes. Built on an MVP architecture with Firebase authentication, a realtime scan history that works offline, and weather-based menu recommendations.",
+            "tags": ["Java", "Android", "TensorFlow Lite", "Firebase"],
+            "image": "/images/projects/food-recognizer.jpg",
+            "category": "mobile",
+            "codeUrl": "https://github.com/riizuki/Food-Recognizer-ML-Android"
+          },
+          {
+            "title": "Warung Ma Edho - Shop Assistant",
+            "description": "A Flutter app that runs a small neighbourhood shop end to end: cashier with receipts and QRIS, stock in and out with damaged-goods and consignment tracking, a customer credit ledger with payment reminders, and a daily finance report that exports to PDF. Everything is stored on the device behind a shared PIN, so it keeps working without a connection.",
+            "tags": ["Flutter", "Dart", "Material Design"],
+            "image": "/images/projects/warung-ma-edho.jpg",
+            "category": "mobile",
             "featured": true
-          },
-          {
-            "title": "Bookshelf API Service",
-            "description": "RESTful API for book collection management, complete with docs and deployment-ready.",
-            "tags": ["Postman", "NodeJS", "Google Cloud"],
-            "image": "/images/projects/bookshelf.png",
-            "category": "backend"
-          },
-          {
-            "title": "Cari Anagram - Word Finder",
-            "description": "A web app that generates every permutation of a word and checks each one against the Indonesian dictionary, showing the valid anagrams with their full definitions. Built as an Algorithm Strategy Analysis course project, with light and dark mode.",
-            "tags": ["HTML", "CSS", "Javascript", "Algorithm"],
-            "image": "/images/projects/anagram.png",
-            "category": "web"
-          },
-          {
-            "title": "Cari Anagram UI Design",
-            "description": "Interface design and presentation mockup for the Cari Anagram app, covering responsive mobile and desktop layouts in both light and dark themes.",
-            "tags": ["UI/UX Design", "Figma"],
-            "image": "/images/projects/anagramui.png",
-            "category": "design"
-          },
-          {
-            "title": "Rizuki News Portal",
-            "description": "A news portal web app with keyword search, breadcrumb navigation and sections for fact-checking, sports and business, laid out around a featured in-depth story.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/news.png",
-            "category": "web"
-          },
-          {
-            "title": "Personal Portfolio Website",
-            "description": "The first iteration of my personal portfolio: a dark, constellation-themed landing page with a bilingual interface, light and dark toggle, and sections for projects, skills and certificates.",
-            "tags": ["ReactJS", "TailwindCSS", "Vite"],
-            "image": "/images/projects/portoflio.png",
-            "category": "web"
-          },
-          {
-            "title": "Suwit Jawa Game",
-            "description": "A browser version of the Javanese hand game of elephant, human and ant, played against a computer opponent with randomised moves and live scoring.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/suwitjawa.png",
-            "category": "web"
-          },
-          {
-            "title": "Todolist App",
-            "description": "A task manager with priority levels, completion state, delete and archive actions, keeping active tasks and the archive in separate lists.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/todolist.png",
-            "category": "web"
           }
         ]
       },
@@ -220,6 +185,7 @@ const resources = {
         "filters": {
           "all": "All",
           "web": "Web",
+          "mobile": "Mobile",
           "design": "Design",
           "backend": "Backend"
         },
@@ -308,89 +274,54 @@ const resources = {
         "viewAll": "Semua proyek",
         "list": [
           {
-            "title": "Desain Mobile - Portofolio",
-            "description": "Desain ulang versi mobile dari portofolio personal ini, menampilkan antarmuka bento grid brutalist, tipografi imersif, dan estetika siber neon.",
-            "tags": ["React", "TailwindCSS", "Framer Motion"],
-            "image": "/images/projects/mobile-portfolio.jpg",
-            "category": "web"
-          },
-          {
-            "title": "Portofolio Guru Piano",
-            "description": "Desain website personal branding elegan dan modern untuk guru les piano privat. Mengusung konsep 'Elegant Classical Piano meets Modern Minimalism' dengan palet ivory dan charcoal yang hangat, menonjolkan profesionalitas pendidikan musik.",
-            "tags": ["UI/UX Design", "Figma", "Branding"],
-            "image": "/images/projects/piano-teacher.jpg",
-            "category": "design"
-          },
-          {
-            "title": "Desain UI Portofolio",
-            "description": "Desain UI portofolio profesional untuk membangun identitas digital sebagai Frontend Developer & UI/UX Designer.",
-            "tags": ["Figma"],
-            "image": "/images/projects/portofolioui.png",
-            "category": "design"
-          },
-          {
-            "title": "Website Kesadaran Sosial",
-            "description": "Website kampanye sosial untuk meningkatkan kesadaran tentang isu kemanusiaan di Papua.",
-            "tags": ["HTML", "CSS", "Javascript", "Webpack"],
-            "image": "/images/projects/papua.png",
-            "category": "web"
-          },
-          {
-            "title": "Aplikasi Web Blog Kota",
-            "description": "Blog interaktif yang menampilkan budaya dan pesona kota Bandung.",
-            "tags": ["ReactJS"],
-            "image": "/images/projects/bandungcity.png",
+            "title": "Tes Prediksi TOEFL",
+            "description": "Platform latihan TOEFL buatan sendiri yang mencakup ketiga section: 50 soal listening dengan audio, 40 soal structure, dan 50 soal reading. Aplikasinya mengurus timer, simpan otomatis, penilaian, dan pembahasan, serta menyimpan progres tiap section secara terpisah sehingga bisa dikerjakan bergantian.",
+            "tags": ["React", "Vite", "Javascript"],
+            "image": "/images/projects/toefl-prediction.jpg",
             "category": "web",
+            "demoUrl": "https://toefl-prediction-test.vercel.app"
+          },
+          {
+            "title": "CatatPintar - Catatan Belajar AI",
+            "description": "Aplikasi catatan kolaboratif untuk mahasiswa, dibangun dengan Next.js, Prisma, dan NextAuth. Saya mengerjakan alur unggah materi kuliah, pembuatan kuis, flashcard, dan chatbot otomatis berbasis Gemini, statistik belajar, serta ekspor PDF.",
+            "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
+            "image": "/images/projects/catatpintar.jpg",
+            "category": "web",
+            "codeUrl": "https://github.com/riizuki/CatatPintar"
+          },
+          {
+            "title": "The Ledger - Demo Blockchain",
+            "description": "Laboratorium blockchain interaktif yang berjalan sepenuhnya di peramban, tersedia dalam bahasa Inggris, Indonesia, dan Jepang. Tujuh bab mengajak mencoba hashing, menambang blok lewat Web Worker, merusak rantai, bergosip antar peer, menandatangani dengan kunci secp256k1 asli, sampai menyimulasikan serangan 51%.",
+            "tags": ["Javascript", "Vite", "Web Workers", "i18n"],
+            "image": "/images/projects/blockchain-demo.jpg",
+            "category": "web",
+            "demoUrl": "https://riizuki.github.io/blockchain-demo/",
+            "codeUrl": "https://github.com/riizuki/blockchain-demo"
+          },
+          {
+            "title": "KKN Lebak Siliwangi 2",
+            "description": "Situs yang mendokumentasikan kegiatan kelompok KKN saya di Kelurahan Lebak Siliwangi, Bandung: menghidupkan kembali bank sampah, memilah sampah bersama warga, serta membuat alat press botol dan pencacah daun untuk RW 05 dan RW 07. Memuat struktur tim, program kerja, lokasi, dan galeri foto dalam dua bahasa.",
+            "tags": ["React", "Vite", "Framer Motion"],
+            "image": "/images/projects/lebak-siliwangi.jpg",
+            "category": "web",
+            "demoUrl": "https://lebak-siliwangi2.vercel.app",
+            "codeUrl": "https://github.com/riizuki/lebak-siliwangi2"
+          },
+          {
+            "title": "Food Recognizer",
+            "description": "Aplikasi Android yang mengenali makanan dari kamera memakai model TensorFlow Lite di perangkat, lalu memperkirakan kandungan gizinya lewat Gemini dan menyarankan resep. Dibangun dengan arsitektur MVP, autentikasi Firebase, riwayat scan realtime yang tetap bisa diakses offline, dan rekomendasi menu berdasarkan cuaca.",
+            "tags": ["Java", "Android", "TensorFlow Lite", "Firebase"],
+            "image": "/images/projects/food-recognizer.jpg",
+            "category": "mobile",
+            "codeUrl": "https://github.com/riizuki/Food-Recognizer-ML-Android"
+          },
+          {
+            "title": "Warung Ma Edho - Asisten Warung",
+            "description": "Aplikasi Flutter yang menjalankan warung kecil dari hulu ke hilir: kasir dengan struk dan QRIS, barang masuk dan keluar lengkap dengan catatan barang rusak dan titipan, buku utang pelanggan beserta pengingat pembayaran, serta laporan keuangan harian yang bisa diekspor ke PDF. Semua data tersimpan di perangkat di balik satu PIN bersama, jadi tetap jalan tanpa koneksi.",
+            "tags": ["Flutter", "Dart", "Material Design"],
+            "image": "/images/projects/warung-ma-edho.jpg",
+            "category": "mobile",
             "featured": true
-          },
-          {
-            "title": "Layanan API Rak Buku",
-            "description": "RESTful API untuk manajemen koleksi buku, lengkap dengan dokumentasi dan siap di-deploy.",
-            "tags": ["Postman", "NodeJS", "Google Cloud"],
-            "image": "/images/projects/bookshelf.png",
-            "category": "backend"
-          },
-          {
-            "title": "Cari Anagram - Pencari Kata",
-            "description": "Aplikasi web yang membangkitkan seluruh permutasi sebuah kata lalu mencocokkannya dengan kamus bahasa Indonesia, menampilkan anagram yang valid beserta definisi lengkapnya. Dibuat sebagai proyek mata kuliah Analisis Strategi Algoritma, dengan mode terang dan gelap.",
-            "tags": ["HTML", "CSS", "Javascript", "Algoritma"],
-            "image": "/images/projects/anagram.png",
-            "category": "web"
-          },
-          {
-            "title": "Desain UI Cari Anagram",
-            "description": "Desain antarmuka dan mockup presentasi untuk aplikasi Cari Anagram, mencakup tata letak responsif versi mobile dan desktop dalam tema terang maupun gelap.",
-            "tags": ["UI/UX Design", "Figma"],
-            "image": "/images/projects/anagramui.png",
-            "category": "design"
-          },
-          {
-            "title": "Portal Berita Rizuki News",
-            "description": "Aplikasi web portal berita dengan pencarian kata kunci, navigasi breadcrumb, serta rubrik periksa fakta, olahraga dan bisnis yang disusun mengelilingi satu berita utama mendalam.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/news.png",
-            "category": "web"
-          },
-          {
-            "title": "Website Portofolio Personal",
-            "description": "Iterasi pertama portofolio personal saya: landing page bertema konstelasi gelap dengan antarmuka dwibahasa, pengalih mode terang dan gelap, serta bagian proyek, skill, dan sertifikat.",
-            "tags": ["ReactJS", "TailwindCSS", "Vite"],
-            "image": "/images/projects/portoflio.png",
-            "category": "web"
-          },
-          {
-            "title": "Game Suwit Jawa",
-            "description": "Versi browser dari permainan suwit Jawa gajah, orang, dan semut, dimainkan melawan komputer dengan pilihan acak dan penghitungan skor secara langsung.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/suwitjawa.png",
-            "category": "web"
-          },
-          {
-            "title": "Aplikasi Todolist",
-            "description": "Pengelola tugas dengan tingkat prioritas, status selesai, serta aksi hapus dan arsip, memisahkan daftar tugas aktif dari arsipnya.",
-            "tags": ["HTML", "CSS", "Javascript"],
-            "image": "/images/projects/todolist.png",
-            "category": "web"
           }
         ]
       },
@@ -478,6 +409,7 @@ const resources = {
         "filters": {
           "all": "Semua",
           "web": "Web",
+          "mobile": "Mobile",
           "design": "Desain",
           "backend": "Backend"
         },
