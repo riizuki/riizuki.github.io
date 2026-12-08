@@ -91,6 +91,48 @@ const resources = {
             "tags": ["Postman", "NodeJS", "Google Cloud"],
             "image": "/images/projects/bookshelf.png",
             "category": "backend"
+          },
+          {
+            "title": "Cari Anagram - Word Finder",
+            "description": "A web app that generates every permutation of a word and checks each one against the Indonesian dictionary, showing the valid anagrams with their full definitions. Built as an Algorithm Strategy Analysis course project, with light and dark mode.",
+            "tags": ["HTML", "CSS", "Javascript", "Algorithm"],
+            "image": "/images/projects/anagram.png",
+            "category": "web"
+          },
+          {
+            "title": "Cari Anagram UI Design",
+            "description": "Interface design and presentation mockup for the Cari Anagram app, covering responsive mobile and desktop layouts in both light and dark themes.",
+            "tags": ["UI/UX Design", "Figma"],
+            "image": "/images/projects/anagramui.png",
+            "category": "design"
+          },
+          {
+            "title": "Rizuki News Portal",
+            "description": "A news portal web app with keyword search, breadcrumb navigation and sections for fact-checking, sports and business, laid out around a featured in-depth story.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/news.png",
+            "category": "web"
+          },
+          {
+            "title": "Personal Portfolio Website",
+            "description": "The first iteration of my personal portfolio: a dark, constellation-themed landing page with a bilingual interface, light and dark toggle, and sections for projects, skills and certificates.",
+            "tags": ["ReactJS", "TailwindCSS", "Vite"],
+            "image": "/images/projects/portoflio.png",
+            "category": "web"
+          },
+          {
+            "title": "Suwit Jawa Game",
+            "description": "A browser version of the Javanese hand game of elephant, human and ant, played against a computer opponent with randomised moves and live scoring.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/suwitjawa.png",
+            "category": "web"
+          },
+          {
+            "title": "Todolist App",
+            "description": "A task manager with priority levels, completion state, delete and archive actions, keeping active tasks and the archive in separate lists.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/todolist.png",
+            "category": "web"
           }
         ]
       },
@@ -307,6 +349,48 @@ const resources = {
             "tags": ["Postman", "NodeJS", "Google Cloud"],
             "image": "/images/projects/bookshelf.png",
             "category": "backend"
+          },
+          {
+            "title": "Cari Anagram - Pencari Kata",
+            "description": "Aplikasi web yang membangkitkan seluruh permutasi sebuah kata lalu mencocokkannya dengan kamus bahasa Indonesia, menampilkan anagram yang valid beserta definisi lengkapnya. Dibuat sebagai proyek mata kuliah Analisis Strategi Algoritma, dengan mode terang dan gelap.",
+            "tags": ["HTML", "CSS", "Javascript", "Algoritma"],
+            "image": "/images/projects/anagram.png",
+            "category": "web"
+          },
+          {
+            "title": "Desain UI Cari Anagram",
+            "description": "Desain antarmuka dan mockup presentasi untuk aplikasi Cari Anagram, mencakup tata letak responsif versi mobile dan desktop dalam tema terang maupun gelap.",
+            "tags": ["UI/UX Design", "Figma"],
+            "image": "/images/projects/anagramui.png",
+            "category": "design"
+          },
+          {
+            "title": "Portal Berita Rizuki News",
+            "description": "Aplikasi web portal berita dengan pencarian kata kunci, navigasi breadcrumb, serta rubrik periksa fakta, olahraga dan bisnis yang disusun mengelilingi satu berita utama mendalam.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/news.png",
+            "category": "web"
+          },
+          {
+            "title": "Website Portofolio Personal",
+            "description": "Iterasi pertama portofolio personal saya: landing page bertema konstelasi gelap dengan antarmuka dwibahasa, pengalih mode terang dan gelap, serta bagian proyek, skill, dan sertifikat.",
+            "tags": ["ReactJS", "TailwindCSS", "Vite"],
+            "image": "/images/projects/portoflio.png",
+            "category": "web"
+          },
+          {
+            "title": "Game Suwit Jawa",
+            "description": "Versi browser dari permainan suwit Jawa gajah, orang, dan semut, dimainkan melawan komputer dengan pilihan acak dan penghitungan skor secara langsung.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/suwitjawa.png",
+            "category": "web"
+          },
+          {
+            "title": "Aplikasi Todolist",
+            "description": "Pengelola tugas dengan tingkat prioritas, status selesai, serta aksi hapus dan arsip, memisahkan daftar tugas aktif dari arsipnya.",
+            "tags": ["HTML", "CSS", "Javascript"],
+            "image": "/images/projects/todolist.png",
+            "category": "web"
           }
         ]
       },
