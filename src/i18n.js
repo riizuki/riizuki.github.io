@@ -51,7 +51,7 @@ const resources = {
         "list": [
           {
             "title": "TOEFL Prediction Test",
-            "description": "A self-built TOEFL practice platform covering all three sections: 50 listening questions with audio, 40 structure questions and 50 reading questions. It handles timing, autosave, scoring and answer explanations, and each section keeps its own progress so a test can be taken in parts.",
+            "description": "A TOEFL practice platform with all three sections — listening, structure and reading. Timed, autosaved and scored, with explanations and per-section progress.",
             "tags": ["React", "Vite", "Javascript"],
             "image": "/images/projects/toefl-prediction.jpg",
             "category": "web",
@@ -59,7 +59,7 @@ const resources = {
           },
           {
             "title": "CatatPintar - AI Study Notes",
-            "description": "A collaborative note-taking app for students, built on Next.js with Prisma and NextAuth. I contributed the lecture-material upload pipeline, the automated quiz, flashcard and chatbot generation on top of Gemini, learning statistics, and the PDF export.",
+            "description": "A collaborative note-taking app for students. I built the material upload pipeline, the Gemini-powered quiz, flashcard and chatbot generation, learning stats and PDF export.",
             "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
             "image": "/images/projects/catatpintar.jpg",
             "category": "web",
@@ -67,7 +67,7 @@ const resources = {
           },
           {
             "title": "The Ledger - Blockchain Demo",
-            "description": "An interactive blockchain lab that runs entirely in the browser, in English, Indonesian and Japanese. Seven chapters let you hash text, mine blocks in a Web Worker, corrupt a chain, gossip between peers, sign with real secp256k1 keys, and stage a 51% attack.",
+            "description": "An interactive blockchain lab that runs entirely in the browser. Seven chapters: hash text, mine blocks, break a chain, sign with real keys and stage a 51% attack.",
             "tags": ["Javascript", "Vite", "Web Workers", "i18n"],
             "image": "/images/projects/blockchain-demo.jpg",
             "category": "web",
@@ -76,7 +76,7 @@ const resources = {
           },
           {
             "title": "KKN Lebak Siliwangi 2",
-            "description": "A site documenting my university community-service group's work in Kelurahan Lebak Siliwangi, Bandung: reviving the waste bank, sorting waste with the residents, and building a bottle press and leaf shredder for RW 05 and RW 07. Covers the team, work programmes, location and photo gallery, in Indonesian and English.",
+            "description": "A bilingual site documenting my community-service group's work in Lebak Siliwangi, Bandung: reviving the waste bank and building a bottle press and leaf shredder.",
             "tags": ["React", "Vite", "Framer Motion"],
             "image": "/images/projects/lebak-siliwangi.jpg",
             "category": "web",
@@ -85,7 +85,7 @@ const resources = {
           },
           {
             "title": "Food Recognizer",
-            "description": "An Android app that identifies food from the camera with an on-device TensorFlow Lite model, then estimates its nutrition through Gemini and suggests recipes. Built on an MVP architecture with Firebase authentication, a realtime scan history that works offline, and weather-based menu recommendations.",
+            "description": "An Android app that identifies food from the camera with an on-device TensorFlow Lite model, then estimates its nutrition through Gemini and suggests recipes.",
             "tags": ["Java", "Android", "TensorFlow Lite", "Firebase"],
             "image": "/images/projects/food-recognizer.jpg",
             "category": "mobile",
@@ -93,7 +93,7 @@ const resources = {
           },
           {
             "title": "Warung Ma Edho - Shop Assistant",
-            "description": "A Flutter app that runs a small neighbourhood shop end to end: cashier with receipts and QRIS, stock in and out with damaged-goods and consignment tracking, a customer credit ledger with payment reminders, and a daily finance report that exports to PDF. Everything is stored on the device behind a shared PIN, so it keeps working without a connection.",
+            "description": "A Flutter app that runs a neighbourhood shop end to end: cashier, stock, customer credit ledger and daily finance report. Stored on the device, so it works offline.",
             "tags": ["Flutter", "Dart", "Material Design"],
             "image": "/images/projects/warung-ma-edho.jpg",
             "category": "mobile",
@@ -140,12 +140,8 @@ const resources = {
           { "title": "React Developer Expert", "date": "June 2025", "issuer": "IDCamp 2024 by Indosat Ooredoo Hutchison", "image": "/images/certificate/idcamp-react.png" },
           { "title": "Flutter Developer Expert", "date": "January 2025", "issuer": "IDCamp 2025 by Indosat Ooredoo Hutchison", "image": "/images/certificate/flutter-expert.png" },
           { "title": "Frontend Developer Expert", "date": "January 2024", "issuer": "Dicoding Indonesia", "image": "/images/certificate/dicoding-frontend.png" },
-          { "title": "UI/UX Design With Figma", "date": "October 2024", "issuer": "Udemy", "image": "/images/certificate/certificate-figma.jpg" },
           { "title": "Javascript Intermediate (Gold)", "date": "February 2025", "issuer": "Skilvul", "image": "/images/certificate/certificate-gold.jpg" },
-          { "title": "Introduction Cyber Security", "date": "April 2023", "issuer": "Cisco Academy", "image": "/images/certificate/certificate-cyber.jpg" },
-          { "title": "Belajar Cepat Vue.JS", "date": "June 2023", "issuer": "Codepolitan", "image": "/images/certificate/certificate-vue.jpg" },
-          { "title": "Jquery Basic", "date": "June 2023", "issuer": "Codepolitan", "image": "/images/certificate/certificate-jquery.jpg" },
-          { "title": "Web Programming Basic", "date": "March 2023", "issuer": "Jabar Digital Academy", "image": "/images/certificate/certificate-pemweb.jpg" }
+          { "title": "Introduction Cyber Security", "date": "April 2023", "issuer": "Cisco Academy", "image": "/images/certificate/certificate-cyber.jpg" }
         ],
         "view": "View Credential"
       },
@@ -275,7 +271,7 @@ const resources = {
         "list": [
           {
             "title": "Tes Prediksi TOEFL",
-            "description": "Platform latihan TOEFL buatan sendiri yang mencakup ketiga section: 50 soal listening dengan audio, 40 soal structure, dan 50 soal reading. Aplikasinya mengurus timer, simpan otomatis, penilaian, dan pembahasan, serta menyimpan progres tiap section secara terpisah sehingga bisa dikerjakan bergantian.",
+            "description": "Platform latihan TOEFL dengan ketiga section — listening, structure, dan reading. Ada timer, simpan otomatis, penilaian, pembahasan, dan progres terpisah tiap section.",
             "tags": ["React", "Vite", "Javascript"],
             "image": "/images/projects/toefl-prediction.jpg",
             "category": "web",
@@ -283,7 +279,7 @@ const resources = {
           },
           {
             "title": "CatatPintar - Catatan Belajar AI",
-            "description": "Aplikasi catatan kolaboratif untuk mahasiswa, dibangun dengan Next.js, Prisma, dan NextAuth. Saya mengerjakan alur unggah materi kuliah, pembuatan kuis, flashcard, dan chatbot otomatis berbasis Gemini, statistik belajar, serta ekspor PDF.",
+            "description": "Aplikasi catatan kolaboratif untuk mahasiswa. Saya mengerjakan alur unggah materi, pembuatan kuis, flashcard, dan chatbot berbasis Gemini, statistik belajar, dan ekspor PDF.",
             "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
             "image": "/images/projects/catatpintar.jpg",
             "category": "web",
@@ -291,7 +287,7 @@ const resources = {
           },
           {
             "title": "The Ledger - Demo Blockchain",
-            "description": "Laboratorium blockchain interaktif yang berjalan sepenuhnya di peramban, tersedia dalam bahasa Inggris, Indonesia, dan Jepang. Tujuh bab mengajak mencoba hashing, menambang blok lewat Web Worker, merusak rantai, bergosip antar peer, menandatangani dengan kunci secp256k1 asli, sampai menyimulasikan serangan 51%.",
+            "description": "Laboratorium blockchain interaktif yang berjalan sepenuhnya di peramban. Tujuh bab: hashing, menambang blok, merusak rantai, tanda tangan kunci asli, dan serangan 51%.",
             "tags": ["Javascript", "Vite", "Web Workers", "i18n"],
             "image": "/images/projects/blockchain-demo.jpg",
             "category": "web",
@@ -300,7 +296,7 @@ const resources = {
           },
           {
             "title": "KKN Lebak Siliwangi 2",
-            "description": "Situs yang mendokumentasikan kegiatan kelompok KKN saya di Kelurahan Lebak Siliwangi, Bandung: menghidupkan kembali bank sampah, memilah sampah bersama warga, serta membuat alat press botol dan pencacah daun untuk RW 05 dan RW 07. Memuat struktur tim, program kerja, lokasi, dan galeri foto dalam dua bahasa.",
+            "description": "Situs dwibahasa yang mendokumentasikan kegiatan KKN saya di Lebak Siliwangi, Bandung: menghidupkan bank sampah serta membuat alat press botol dan pencacah daun.",
             "tags": ["React", "Vite", "Framer Motion"],
             "image": "/images/projects/lebak-siliwangi.jpg",
             "category": "web",
@@ -309,7 +305,7 @@ const resources = {
           },
           {
             "title": "Food Recognizer",
-            "description": "Aplikasi Android yang mengenali makanan dari kamera memakai model TensorFlow Lite di perangkat, lalu memperkirakan kandungan gizinya lewat Gemini dan menyarankan resep. Dibangun dengan arsitektur MVP, autentikasi Firebase, riwayat scan realtime yang tetap bisa diakses offline, dan rekomendasi menu berdasarkan cuaca.",
+            "description": "Aplikasi Android yang mengenali makanan dari kamera memakai model TensorFlow Lite di perangkat, lalu memperkirakan gizinya lewat Gemini dan menyarankan resep.",
             "tags": ["Java", "Android", "TensorFlow Lite", "Firebase"],
             "image": "/images/projects/food-recognizer.jpg",
             "category": "mobile",
@@ -317,7 +313,7 @@ const resources = {
           },
           {
             "title": "Warung Ma Edho - Asisten Warung",
-            "description": "Aplikasi Flutter yang menjalankan warung kecil dari hulu ke hilir: kasir dengan struk dan QRIS, barang masuk dan keluar lengkap dengan catatan barang rusak dan titipan, buku utang pelanggan beserta pengingat pembayaran, serta laporan keuangan harian yang bisa diekspor ke PDF. Semua data tersimpan di perangkat di balik satu PIN bersama, jadi tetap jalan tanpa koneksi.",
+            "description": "Aplikasi Flutter yang menjalankan warung kecil dari hulu ke hilir: kasir, stok, buku utang pelanggan, dan laporan keuangan harian. Data di perangkat, jalan tanpa koneksi.",
             "tags": ["Flutter", "Dart", "Material Design"],
             "image": "/images/projects/warung-ma-edho.jpg",
             "category": "mobile",
@@ -364,12 +360,8 @@ const resources = {
           { "title": "React Developer Expert", "date": "Juni 2025", "issuer": "IDCamp 2024 by Indosat Ooredoo Hutchison", "image": "/images/certificate/idcamp-react.png" },
           { "title": "Flutter Developer Expert", "date": "Januari 2025", "issuer": "IDCamp 2025 by Indosat Ooredoo Hutchison", "image": "/images/certificate/flutter-expert.png" },
           { "title": "Frontend Developer Expert", "date": "Januari 2024", "issuer": "Dicoding Indonesia", "image": "/images/certificate/dicoding-frontend.png" },
-          { "title": "UI/UX Design With Figma", "date": "Oktober 2024", "issuer": "Udemy", "image": "/images/certificate/certificate-figma.jpg" },
           { "title": "Javascript Intermediate (Gold)", "date": "Februari 2025", "issuer": "Skilvul", "image": "/images/certificate/certificate-gold.jpg" },
-          { "title": "Introduction Cyber Security", "date": "April 2023", "issuer": "Cisco Academy", "image": "/images/certificate/certificate-cyber.jpg" },
-          { "title": "Belajar Cepat Vue.JS", "date": "Juni 2023", "issuer": "Codepolitan", "image": "/images/certificate/certificate-vue.jpg" },
-          { "title": "Jquery Basic", "date": "Juni 2023", "issuer": "Codepolitan", "image": "/images/certificate/certificate-jquery.jpg" },
-          { "title": "Web Programming Basic", "date": "Maret 2023", "issuer": "Jabar Digital Academy", "image": "/images/certificate/certificate-pemweb.jpg" }
+          { "title": "Introduction Cyber Security", "date": "April 2023", "issuer": "Cisco Academy", "image": "/images/certificate/certificate-cyber.jpg" }
         ],
         "view": "Lihat Kredensial"
       },
