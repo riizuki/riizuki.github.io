@@ -22,11 +22,14 @@ export default function Feature() {
     const side = (window.innerWidth >= 900 ? 33.4 : 19) * (1 - p);
     return `inset(0% ${side}% 0% ${side}%)`;
   });
+  // Settles at 1 so the artwork is never cropped once the stage is pinned.
   const pictureScale = useTransform([entry, hold], ([e, h]) => {
     if (reduce) return 1;
-    return e < 1 ? 1.32 - 0.22 * e : 1.1 - 0.1 * h;
+    return e < 1 ? 1.14 - 0.14 * e : 1;
   });
-  const titleX = useTransform(hold, [0, 1], [reduce ? '0%' : '38%', '0%'], { ease: easeOut });
+  // Lands by the time the stage is a little over half pinned, so the title
+  // reads straight for most of the hold instead of only at the very end.
+  const titleX = useTransform(hold, [0, 0.55], [reduce ? '0%' : '20%', '0%'], { ease: easeOut });
 
   if (!project) return null;
 
@@ -38,17 +41,31 @@ export default function Feature() {
         </motion.div>
 
         <div className="sl-feature__copy sl-grid">
-          <p className="sl-feature__tags sl-t3">{t('home.featureLabel')} · {project.tags?.join(' · ')}</p>
+          <p className="sl-feature__eyebrow sl-t3">
+            <span>{t('home.featureLabel')}</span>
+            <span className="sl-feature__rule" aria-hidden="true" />
+            <span>{t(`home.filters.${project.category}`, project.category)}</span>
+          </p>
+
           <div className="sl-feature__titlebox">
             <motion.h2 className="sl-feature__title sl-t4" style={{ '--len': project.title.length, x: titleX }}>
               {project.title}
             </motion.h2>
           </div>
-          <p className="sl-feature__client sl-t6">{project.description}</p>
-          <ul className="sl-feature__credits sl-t3">
-            {project.tags?.map((tag) => <li key={tag}>{tag}</li>)}
-            <li>{t('home.featureCredit')}</li>
-          </ul>
+
+          <p className="sl-feature__lead sl-t6">{project.description}</p>
+
+          {/* A labelled spec list, so the stack reads as credits rather than
+              as the same tag row repeated under the title. */}
+          <dl className="sl-feature__meta sl-t3">
+            <dt>{t('home.featureMeta.stack')}</dt>
+            <dd>{project.tags?.join(', ')}</dd>
+            <dt>{t('home.featureMeta.platform')}</dt>
+            <dd>{t(`home.filters.${project.category}`, project.category)}</dd>
+            <dt>{t('home.featureMeta.credit')}</dt>
+            <dd>{t('home.featureCredit')}</dd>
+          </dl>
+
           <NavLink to="/projects" className="sl-feature__cta sl-btn sl-btn--light">{t('home.viewProject')}</NavLink>
         </div>
       </div>

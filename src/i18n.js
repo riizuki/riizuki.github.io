@@ -59,7 +59,7 @@ const resources = {
           },
           {
             "title": "CatatPintar - AI Study Notes",
-            "description": "A collaborative note-taking app for students. I built the material upload pipeline, the Gemini-powered quiz, flashcard and chatbot generation, learning stats and PDF export.",
+            "description": "A study-notes app for students. Lecture slides are split into points, then AI checks your notes against them and shows exactly what you missed — plus quizzes, flashcards and PDF export.",
             "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
             "image": "/images/projects/catatpintar.jpg",
             "category": "web",
@@ -188,6 +188,11 @@ const resources = {
         "allProjects": "All projects",
         "featureLabel": "Featured case",
         "featureCredit": "Design and development by Rizky",
+        "featureMeta": {
+          "stack": "Stack",
+          "platform": "Platform",
+          "credit": "Credit"
+        },
         "viewProject": "View the project",
         "stack": "Tools I keep company with",
         "stackIntro": "Languages, frameworks and tools I reach for — some for one project, most for years.",
@@ -279,7 +284,7 @@ const resources = {
           },
           {
             "title": "CatatPintar - Catatan Belajar AI",
-            "description": "Aplikasi catatan kolaboratif untuk mahasiswa. Saya mengerjakan alur unggah materi, pembuatan kuis, flashcard, dan chatbot berbasis Gemini, statistik belajar, dan ekspor PDF.",
+            "description": "Aplikasi catatan belajar untuk mahasiswa. Slide dosen dipecah jadi poin, lalu AI membandingkannya dengan catatanmu dan menunjukkan bagian mana yang terlewat — plus kuis, flashcard, dan ekspor PDF.",
             "tags": ["Next.js", "Prisma", "NextAuth", "Gemini AI"],
             "image": "/images/projects/catatpintar.jpg",
             "category": "web",
@@ -408,6 +413,11 @@ const resources = {
         "allProjects": "Semua proyek",
         "featureLabel": "Studi kasus pilihan",
         "featureCredit": "Desain dan pengembangan oleh Rizky",
+        "featureMeta": {
+          "stack": "Teknologi",
+          "platform": "Platform",
+          "credit": "Kredit"
+        },
         "viewProject": "Lihat proyeknya",
         "stack": "Teknologi andalan saya",
         "stackIntro": "Bahasa, framework, dan tools yang saya pakai — sebagian untuk satu proyek, kebanyakan sudah bertahun-tahun.",
