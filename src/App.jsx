@@ -13,7 +13,7 @@ import Certificates from './pages/Certificates';
 import Contact from './pages/Contact';
 import Journal from './pages/Journal';
 import NotFound from './pages/NotFound';
-import Loader from './components/Loader';
+import Loader, { LOADER_MS } from './components/Loader';
 import Cursor from './components/Cursor';
 
 function App() {
@@ -22,7 +22,7 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setLoading(false);
-    }, 1800);
+    }, LOADER_MS);
     return () => {
       clearTimeout(timer);
     };
